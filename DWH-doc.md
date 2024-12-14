@@ -9,7 +9,7 @@
     mortgage_rate Float32 DEFAULT 0, -- Ставка ипотеки
     address String, -- Адрес объекта недвижимости
     address_id UInt64, -- Идентификатор адреса
-    area Float64, -- Площадь недвижимости (изменен тип)
+    area Float64, -- Площадь недвижимости 
     rooms UInt8, -- Количество комнат
     floor UInt8, -- Этаж недвижимости
     description String DEFAULT '', -- Описание объекта недвижимости
@@ -30,7 +30,7 @@
     pin_color Bool, -- Признак цвета пина (изменен тип)
     longitude Float64, -- Долгота объекта недвижимости
     latitude Float64, -- Широта объекта недвижимости
-    subway_distances Array(Float64), -- Расстояния до ближайших станций метро
+    subway_distances Array(Float64), -- Расстояния до ближайших станций метро в порядке subway_names 
     subway_names Array(String), -- Названия ближайших станций метро
     photo_urls Array(String), -- Массив ссылок на фотографии объекта
     monthly_payment Decimal(18, 2) DEFAULT 0, -- Ежемесячный платеж
@@ -38,13 +38,13 @@
     auction_status Float64, -- Статус аукциона (изменен тип)
     uid UUID, -- Уникальный идентификатор записи (новое поле)
     platform_id UInt8, -- Идентификатор платформы размещения
-    created_at DateTime, -- Время создания записи
+    created_at DateTime, -- Время создания записи в ETL
     seller_type Enum8('DEVELOPER' = 1, 'AGENCY' = 2, 'OWNER' = 3, 'PRIVATE_AGENT' = 4, 'AGENT' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN', -- Тип продавца
     flat_type Enum8('SECONDARY' = 1, 'NEW_FLAT' = 2, 'NEW_SECONDARY' = 3, 'UNKNOWN' = 4) DEFAULT 'UNKNOWN', -- Тип объекта недвижимости
     height Float64, -- Высота потолков (новое поле)
     area_rooms Float64, -- Площадь комнат (новое поле)
     previous_price Float64, -- Предыдущая стоимость (новое поле)
-    renovation_offer String, -- Предложение по ремонту (новое поле)
+    renovation_offer String, -- Состояние ремонта (новое поле)
     subway_time Map(String, Tuple(String, Int32)), -- Время до ближайших станций метро (новое поле)
     balcony_type Enum8('BALCONY' = 1, 'LOGGIA' = 2, 'TWO_LOGGIA' = 3, 'BALCONY__LOGGIA' = 4, 'TWO_BALCONY' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN', -- Тип 
     балкона (новое поле)
@@ -58,5 +58,6 @@
 ## v_listings_actual added columns release 1.1
 
 ```sql
+
     object_id UInt64 
     predicted_price Float64
