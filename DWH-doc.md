@@ -46,14 +46,17 @@
     previous_price Float64, -- Предыдущая стоимость (новое поле)
     renovation_offer String, -- Предложение по ремонту (новое поле)
     subway_time Map(String, Tuple(String, Int32)), -- Время до ближайших станций метро (новое поле)
-    balcony_type Enum8('BALCONY' = 1, 'LOGGIA' = 2, 'TWO_LOGGIA' = 3, 'BALCONY__LOGGIA' = 4, 'TWO_BALCONY' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN', -- Тип балкона (новое поле)
+    balcony_type Enum8('BALCONY' = 1, 'LOGGIA' = 2, 'TWO_LOGGIA' = 3, 'BALCONY__LOGGIA' = 4, 'TWO_BALCONY' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN', -- Тип 
+    балкона (новое поле)
     window_view Enum8('YARD' = 1, 'YARD_STREET' = 2, 'STREET' = 3, 'UNKNOWN' = 4) DEFAULT 'UNKNOWN', -- Вид из окна (новое поле)
     built_year_offer UInt8, -- Год постройки (новое поле)
     building_state Enum8('UNFINISHED' = 1, 'HAND_OVER' = 2, 'UNKNOWN' = 3) DEFAULT 'UNKNOWN', -- Состояние здания (новое поле)
-    type_house_offer Enum8('MONOLIT' = 1, 'BRICK' = 2, 'MONOLIT_BRICK' = 3, 'PANEL' = 4, 'WOOD' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN' -- Тип дома (новое поле)
+    type_house_offer Enum8('MONOLIT' = 1, 'BRICK' = 2, 'MONOLIT_BRICK' = 3, 'PANEL' = 4, 'WOOD' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN' -- Тип дома (новое 
+    поле)
+
 
 ## v_listings_actual added columns release 1.1
-```sql
 
-object_id UInt64 
-predicted_price Float64
+```sql
+    object_id UInt64 
+    predicted_price Float64
