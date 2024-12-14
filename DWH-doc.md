@@ -54,11 +54,3 @@
     type_house_offer Enum8('MONOLIT' = 1, 'BRICK' = 2, 'MONOLIT_BRICK' = 3, 'PANEL' = 4, 'WOOD' = 5, 'UNKNOWN' = 6) DEFAULT 'UNKNOWN' -- Тип дома (новое 
     поле)
 
-***
-
-## v_listings_actual added columns release 1.1
-
-```sql
-
-    object_id UInt64 
-    predicted_price Float64
