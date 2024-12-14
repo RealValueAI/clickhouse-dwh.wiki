@@ -3,17 +3,16 @@
 
 ## listings_actual Schema release 1.1
 
-# Новая схема таблицы
-
 ```sql
-    listing_id UInt64, -- Уникальный идентификатор объявления
-    listing_url String, -- URL объявления
-    price Decimal(18, 2), -- Стоимость объекта недвижимости
-    price_per_sqm Decimal(18, 2), -- Цена за квадратный метр
-    mortgage_rate Float32 DEFAULT 0, -- Ставка ипотеки
-    address String, -- Адрес объекта недвижимости
-    address_id UInt64, -- Идентификатор адреса
-    area **<span style="background-color:yellow">Float64</span>**, -- Площадь недвижимости (тип изменен)
+
+listing_id UInt64, -- Уникальный идентификатор объявления
+listing_url String, -- URL объявления
+price Decimal(18, 2), -- Стоимость объекта недвижимости
+price_per_sqm Decimal(18, 2), -- Цена за квадратный метр
+mortgage_rate Float32 DEFAULT 0, -- Ставка ипотеки
+address String, -- Адрес объекта недвижимости
+address_id UInt64, -- Идентификатор адреса
+area **<span style="background-color:yellow">Float64</span>**, -- Площадь недвижимости (тип изменен)
     rooms UInt8, -- Количество комнат
     floor UInt8, -- Этаж недвижимости
     description String DEFAULT '', -- Описание объекта недвижимости
