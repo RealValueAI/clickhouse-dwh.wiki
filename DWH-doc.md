@@ -1,3 +1,13 @@
+
+## v_listings_actual added columns release 1.1
+
+```sql
+
+    object_id UInt64 
+    predicted_price Float64
+```
+***
+
 ## listings_actual Schema release 1.1
 
 ```sql
