@@ -3,8 +3,8 @@
 
 ```sql
 
-    object_id UInt64 
-    predicted_price Float64
+    object_id UInt64 -- Уникальный идентификатор объекта
+    predicted_price Float64 -- Предсказанная цена
 ```
 ***
 
